@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bandeja — DL Servicios Lingüísticos</title>
+<link rel="icon" href="../assets/fav-32.png" sizes="32x32">
+<link rel="stylesheet" href="../v2.css?v=5">
+<link rel="stylesheet" href="bandeja.css?v=5">
+</head>
+<body class="bdj">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="bdj-hd">
+  <a class="lg" href="../"><img src="../assets/logo-negro.png" alt="DL Servicios Lingüísticos" width="523" height="77"></a>
+  <div class="bdj-hd-r">
+    <p class="bdj-who" id="who" hidden></p>
+    <button class="bdj-out" type="button" id="out" hidden>Salir</button>
+  </div>
+</header>
+<main id="main">
+  <section class="bdj-login" id="loginView">
+    <p class="eyebrow"><span class="n">DL</span><span>Bandeja</span></p>
+    <h1>Solicitudes del asistente</h1>
+    <p class="sub" id="loginNote">Entra con tu usuario de la bandeja para ver y responder las cotizaciones.</p>
+    <form id="loginForm" class="bdj-card">
+      <label>Usuario<input type="text" name="user" autocomplete="username" required></label>
+      <label>Contraseña<input type="password" name="pass" autocomplete="current-password" required></label>
+      <p class="ferr" id="loginErr" role="alert"></p>
+      <button class="btn b1 dkb" type="submit"><span>Entrar</span></button>
+    </form>
+  </section>
+
+  <section class="bdj-app" id="appView" hidden>
+    <div class="bdj-bar">
+      <div>
+        <p class="eyebrow"><span class="n">DL</span><span>Bandeja</span></p>
+        <h1>Solicitudes</h1>
+      </div>
+      <div class="bdj-filters" role="tablist" aria-label="Estado">
+        <button type="button" data-status="todos" class="on">Todas</button>
+        <button type="button" data-status="nuevo">Nuevas</button>
+        <button type="button" data-status="en-proceso">En proceso</button>
+        <button type="button" data-status="cotizado">Cotizadas</button>
+        <button type="button" data-status="cerrado">Cerradas</button>
+      </div>
+    </div>
+    <div class="bdj-grid">
+      <aside class="bdj-list" id="list" aria-label="Conversaciones"></aside>
+      <article class="bdj-detail" id="detail">
+        <p class="bdj-empty">Elige una solicitud para ver los datos y responder.</p>
+      </article>
+    </div>
+  </section>
+</main>
+<script src="../chat-config.js"></script>
+<script src="../chat-store.js"></script>
+<script src="bandeja.js?v=5"></script>
+</body>
+</html>
